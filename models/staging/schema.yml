@@ -1,0 +1,15 @@
+version: 2
+sources:
+
+- name: raw_data
+  database: awsdatacatalog
+  schema: raw_data
+  tables: 
+      - name: raw_category 
+      - name: raw_date 
+      - name: raw_event 
+      - name: raw_sales 
+      - name: raw_listing 
+      - name: raw_users 
+      - name: raw_venue 
+      - name: raw_store_sales
